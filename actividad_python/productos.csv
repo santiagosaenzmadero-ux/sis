@@ -1,0 +1,5 @@
+id,nombre,precio,stock,activo
+1,Pipetas,1245.5,10,True
+2,Alimento Pro Plan,7000.0,0,True
+3,Juguete Masticable,1800.0,3,False
+4,Collar para perros,2500.0,8,True
